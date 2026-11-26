@@ -10,6 +10,21 @@ title-block-banner: false
 
 ::: {.pub-item}
 ::: {.pub-title}
+[Farmer-Led Conservation Programs and Nonpoint Source Pollution Abatement](/publication/plwg/)
+:::
+::: {.pub-authors}
+**Jeffrey Hadachek**, Nicole Karwowski, Andrew Stevens
+:::
+::: {.pub-journal}
+*American Journal of Agricultural Economics*, forthcoming
+:::
+::: {.pub-links}
+[{{< fa file-pdf >}} PDF](/files/plwg.pdf){.btn .btn-sm .btn-outline-primary target="_blank"}
+:::
+:::
+
+::: {.pub-item}
+::: {.pub-title}
 [Natural Disasters and U.S. Food Supply Chains](/publication/naturaldisasters/)
 :::
 ::: {.pub-authors}

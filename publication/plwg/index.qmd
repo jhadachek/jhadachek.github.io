@@ -13,6 +13,7 @@ categories:
   - Conservation
 citation:
   type: article-journal
+  container-title: "American Journal of Agricultural Economics"
   url: https://jhadachek.github.io/publication/plwg/
   pdf-url: https://jhadachek.github.io/files/plwg.pdf
 abstract: |
@@ -21,7 +22,7 @@ abstract: |
 
 [{{< fa arrow-left >}} Back to Research](/#research)
 
-**Status:** *Conditionally Accepted at American Journal of Agricultural Economics*
+**Accepted at:** *American Journal of Agricultural Economics*
 
 
 ::: {.pub-links}
