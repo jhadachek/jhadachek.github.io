@@ -8,6 +8,24 @@ title-block-banner: false
 
 ::: {.pub-item}
 ::: {.pub-title}
+NR 151 Progress and Resource Analysis (NPRA) Summary Results
+:::
+A first statewide benchmark of compliance with Wisconsin's agricultural performance standards, with estimates of the cost-share funding and county staff time needed to reach full compliance. With Ken Genskow and Clare Dietz. University of Wisconsin-Madison, Division of Extension, November 2026.
+
+[{{< fa arrow-right >}} Read the report](https://doi.org/10.21231/74cp-se45){.btn .btn-sm .btn-outline-primary}
+:::
+
+::: {.pub-item}
+::: {.pub-title}
+Relative Effectiveness of Pay-for-Practice Versus Pay-for-Outcomes in Phosphorus Abatement
+:::
+A comparison of the cost of reducing phosphorus through USDA's Environmental Quality Incentives Program and through Wisconsin's water quality trading market. With Harry Huntley, Chris Murphy, and Erin Delawalla. Environmental Policy Innovation Center, August 2026.
+
+[{{< fa arrow-right >}} Read the report](https://www.policyinnovation.org/insights/relative-effectiveness-of-pay-for-practice-versus-pay-for-outcomes-inphosphorus-abatement){.btn .btn-sm .btn-outline-primary}
+:::
+
+::: {.pub-item}
+::: {.pub-title}
 Agriculture's Contribution to the Wisconsin Economy
 :::
 Wisconsin agriculture and food processing industries contribute $116 billion to the Wisconsin economy.
