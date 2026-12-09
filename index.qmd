@@ -12,7 +12,6 @@ title-block-banner: false
 
 ::: {.social-icons}
 <a href="mailto:hadachek@wisc.edu" title="Email"><i class="bi bi-envelope-fill"></i></a>
-<a href="https://twitter.com/hadachek" target="_blank" title="Twitter"><i class="bi bi-twitter"></i></a>
 <a href="https://scholar.google.com/citations?hl=en&user=K9CTLFgAAAAJ&view_op=list_works" target="_blank" title="Google Scholar"><i class="bi bi-mortarboard-fill"></i></a>
 <a href="files/cv.pdf" target="_blank" title="CV"><i class="bi bi-file-earmark-person-fill"></i></a>
 :::
@@ -220,6 +219,4 @@ University of Wisconsin-Madison
 :::: {.contact-list}
 - 📧 [hadachek@wisc.edu](mailto:hadachek@wisc.edu)
 - 📞 [785 527 1107](tel:7855271107)
-- 📍 329 Henry Taylor Hall, Madison, WI 53706
-- 🐦 [@hadachek](https://twitter.com/hadachek){target="_blank"}
-::::
+- 📍 329 Henry Taylor Hall, Madison, WI 53706::::

@@ -26,9 +26,6 @@ website:
       - text: "Contact"
         href: /#contact
     right:
-      - icon: twitter
-        href: https://twitter.com/hadachek
-        aria-label: Twitter
       - icon: mortarboard-fill
         href: "https://scholar.google.com/citations?hl=en&user=K9CTLFgAAAAJ&view_op=list_works"
         aria-label: Google Scholar
