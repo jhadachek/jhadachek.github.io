@@ -31,7 +31,7 @@ title-block-banner: false
 Chengwei Fan\*, **Jeffrey Hadachek**
 :::
 ::: {.pub-journal}
-*Food Policy*, forthcoming
+*Food Policy*, 2026
 :::
 ::: {.pub-links}
 [{{< fa file-pdf >}} PDF](/files/naturaldisasters.pdf){.btn .btn-sm .btn-outline-primary target="_blank"}

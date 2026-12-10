@@ -21,15 +21,15 @@ title-block-banner: false
 
 ## Biography
 
-I am an Assistant Professor of Agricultural and Applied Economics at the University of Wisconsin-Madison. My research examines the efficiency and distributional consequences of agricultural production decisions, with a focus on water-related externalities and food supply chain organization. I have active projects on groundwater externalities from climate adaptation, the welfare effects of nitrate contamination in drinking water, nonpoint source pollution from crop production, and risk management incentives in agrifood supply chains.
+I am an Assistant Professor of Agricultural and Applied Economics at the University of Wisconsin-Madison. My research examines the efficiency and distributional consequences of agricultural production decisions, with a focus on water-related externalities and food supply chain organization. I have active projects on the economic returns of agricultural supply chain infrastructure and the effectiveness of agricultural conservation programs.
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-5}
 **Interests**
 
 - Agricultural Production
-- Water Economics
-- Supply Chains / IO
+- Land and Water Economics
+- Supply Chain Organization
 :::
 ::: {.g-col-12 .g-col-md-7}
 **Education**
@@ -71,7 +71,7 @@ Chengwei Fan\*, **Jeffrey Hadachek**
 <small>\* Former UW-Madison AAE MS student</small>
 :::
 ::: {.pub-journal}
-*Food Policy*, forthcoming
+*Food Policy*, 2026
 :::
 ::: {.pub-links}
 [{{< fa file-pdf >}} PDF](files/naturaldisasters.pdf){.btn .btn-sm .btn-outline-primary target="_blank"}
